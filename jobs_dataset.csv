@@ -1,0 +1,16 @@
+job_id,job_title,category,required_skills,description,experience_level,location
+J001,Python Developer,IT,"Python, SQL, Flask, Django, REST API, Git, OOP","Build backend services, APIs, and database-driven applications.",0-2 years,Ahmedabad / Remote
+J002,Data Analyst,Analytics,"Python, SQL, Excel, Power BI, Pandas, NumPy, Statistics","Analyze business data, build dashboards, and communicate insights.",0-2 years,Ahmedabad / Remote
+J003,Machine Learning Engineer,AI/ML,"Python, Machine Learning, Scikit-learn, Pandas, NumPy, TensorFlow, NLP",Develop and evaluate predictive models and machine learning pipelines.,1-3 years,Remote / Bengaluru
+J004,Frontend Developer,Web Development,"HTML, CSS, JavaScript, React, Git, REST API",Build responsive web interfaces and integrate APIs.,0-2 years,Ahmedabad / Remote
+J005,Backend Developer,Software Engineering,"Python, Java, SQL, REST API, Flask, Django, Docker, Git","Design server-side applications, services, and database integrations.",1-3 years,Ahmedabad / Pune
+J006,AI Application Developer,Generative AI,"Python, NLP, LLM, Prompt Engineering, Streamlit, API, Vector Database",Create AI-powered applications using language models and retrieval workflows.,0-2 years,Remote
+J007,QA Automation Engineer,Software Testing,"Python, Selenium, Pytest, API Testing, SQL, Git",Automate software tests and validate application quality.,0-2 years,Ahmedabad
+J008,Data Scientist,Analytics,"Python, Statistics, Machine Learning, SQL, Pandas, Scikit-learn, Data Visualization",Build analytical models and derive insights from structured data.,1-3 years,Remote / Bengaluru
+J009,Cloud / DevOps Engineer,Cloud,"Linux, AWS, Docker, Kubernetes, CI/CD, Git, Python","Deploy, monitor, and automate cloud infrastructure and delivery pipelines.",1-3 years,Remote / Hyderabad
+J010,Cybersecurity Analyst,Security,"Networking, Linux, Python, SIEM, Vulnerability Assessment, Security","Monitor threats, investigate alerts, and assess security risks.",0-2 years,Ahmedabad / Pune
+J011,Java Developer,IT,"Java, Spring Boot, SQL, REST API, OOP, Git",Develop enterprise backend services using Java frameworks.,0-2 years,Ahmedabad / Pune
+J012,Business Intelligence Analyst,Analytics,"SQL, Power BI, Excel, Data Modeling, DAX, Data Visualization","Create business intelligence reports, dashboards, and data models.",1-3 years,Ahmedabad
+J013,Computer Vision Engineer,AI/ML,"Python, OpenCV, Deep Learning, TensorFlow, PyTorch, NumPy",Develop image-processing and computer-vision solutions.,1-3 years,Remote / Bengaluru
+J014,Full Stack Developer,Web Development,"HTML, CSS, JavaScript, React, Node.js, Python, SQL, REST API",Develop complete web applications across frontend and backend.,0-2 years,Ahmedabad / Remote
+J015,Database Developer,Data Engineering,"SQL, MySQL, PostgreSQL, Database Design, Python, ETL","Design, optimize, and maintain relational databases and data pipelines.",0-2 years,Ahmedabad
